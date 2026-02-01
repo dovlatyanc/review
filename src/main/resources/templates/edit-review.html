@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Review</title>
+</head>
+<body>
+<h2>Edit Your Review</h2>
+<form th:action="@{/edit/{id}(id=${review.id})}" method="post">
+    <textarea name="content" rows="5" cols="60" th:text="${review.content}" required></textarea><br/>
+    <button type="submit">Save Changes</button>
+</form>
+<p><a href="/my-reviews">← Cancel</a></p>
+</body>
+</html>
